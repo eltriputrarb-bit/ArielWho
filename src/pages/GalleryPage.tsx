@@ -18,6 +18,13 @@ export function GalleryPage() {
   const visibleItems = GALLERY_ITEMS.filter(
     (item) => filter === 'all' || item.category === filter
   );
+  const lightboxList: GalleryItem[] = [
+    ...(showFeatured ? [FEATURED_PHOTO] : []),
+    ...visibleItems,
+  ];
+  const selectedIndex = selectedItem
+    ? lightboxList.findIndex((entry) => entry.id === selectedItem.id)
+    : -1;
 
   return (
     <main id="gallery-top" className="flex-1 animate-surface-enter">
@@ -77,11 +84,14 @@ export function GalleryPage() {
         <section className="max-w-7xl mx-auto px-5 lg:px-12 pb-gutter-lg lg:pb-gutter-xl">
           <article className="rounded bg-showcase text-on-showcase border border-light-outline-variant dark:border-zinc-800 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
             {/* Image Container */}
-            <div className="lg:col-span-7 bg-light-on-background">
+            <div
+              className="lg:col-span-7 bg-light-on-background cursor-zoom-in relative group"
+              onClick={() => setSelectedItem(FEATURED_PHOTO)}
+            >
               <img
                 src={FEATURED_PHOTO.image}
                 alt={FEATURED_PHOTO.imageAlt}
-                className="w-full h-56 sm:h-80 lg:h-[420px] object-cover block"
+                className="w-full h-56 sm:h-80 lg:h-[420px] object-cover block transition-opacity duration-state-change group-hover:opacity-95"
               />
             </div>
 
@@ -200,6 +210,16 @@ export function GalleryPage() {
       <GalleryModal
         item={selectedItem}
         onClose={() => setSelectedItem(null)}
+        hasPrev={selectedIndex > 0}
+        hasNext={selectedIndex >= 0 && selectedIndex < lightboxList.length - 1}
+        onPrev={() => {
+          if (selectedIndex > 0) setSelectedItem(lightboxList[selectedIndex - 1]);
+        }}
+        onNext={() => {
+          if (selectedIndex >= 0 && selectedIndex < lightboxList.length - 1) {
+            setSelectedItem(lightboxList[selectedIndex + 1]);
+          }
+        }}
       />
     </main>
   );
