@@ -49,7 +49,7 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
             <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
               Pelajar yang sedang mendalami teknologi, desain, dan
               fotografi—mencatat proses belajar serta berbagai karya selama masa
-              sekolah.
+              sekolah
             </p>
 
             <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-gutter-sm sm:gap-gutter-md w-full sm:w-auto">
@@ -142,7 +142,7 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
             </div>
             <p className="font-body text-xs sm:text-body-sm text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-balance">
               Rekam jejak pendidikan formal dari tingkat dasar hingga menengah
-              kejuruan.
+              kejuruan
             </p>
           </div>
 
