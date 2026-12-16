@@ -49,9 +49,9 @@ export function App() {
 
   useEffect(() => {
     const titles: Record<PageId, string> = {
-      home: 'ELTRI — Curated Gallery & Profile',
-      gallery: 'ELTRI — Gallery',
-      profile: 'ELTRI — Profile',
+      home: 'WHO — Home',
+      gallery: 'WHO — Gallery',
+      profile: 'WHO — Profile',
     };
     document.title = titles[activePage];
   }, [activePage]);
