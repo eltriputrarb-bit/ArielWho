@@ -28,28 +28,22 @@ export function GalleryPage() {
   return (
     <main id="gallery-top" className="flex-1 animate-surface-enter">
       {/* Gallery Header & Filter Bar */}
-      <section className="max-w-7xl mx-auto px-5 lg:px-12 pt-10 sm:pt-14 lg:pt-section pb-gutter-lg lg:pb-gutter-xl">
+      <section className="container-wrap pt-10 sm:pt-14 lg:pt-section pb-gutter-lg lg:pb-gutter-xl">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg border-b border-light-outline-variant dark:border-zinc-800 pb-gutter-xl">
           <div className="flex flex-col gap-gutter-sm">
             <div className="inline-flex items-center gap-gutter-sm">
-              <span
-                className="w-2 h-2 rounded-full bg-accent inline-block"
-                aria-hidden="true"
-              />
-              <span className="font-label text-[10px] sm:text-label-md text-light-primary dark:text-accent uppercase tracking-wider">
-                GALLERY // ARCHIVE 2026
-              </span>
+              <span className="dot-accent" aria-hidden="true" />
+              <span className="eyebrow">GALLERY // ARCHIVE 2026</span>
             </div>
             <h1 className="font-display text-2xl sm:text-display-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance">
               Exhibitions &amp; Field Captures
             </h1>
-            <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
+            <p className="body-copy">
               Curated street photography and spatial studies indexed by medium
               and date.
             </p>
           </div>
 
-          {/* Category Filter Pills */}
           <div
             role="tablist"
             aria-label="Filter gallery works"
@@ -67,11 +61,7 @@ export function GalleryPage() {
                     setFilter(tab.id);
                     setSelectedIndex(null);
                   }}
-                  className={
-                    active
-                      ? 'px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-[10px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change'
-                      : 'px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface-variant dark:text-showcase-muted font-label text-[10px] sm:text-label-md uppercase tracking-wider hover:border-light-primary dark:hover:border-accent transition-colors duration-state-change ease-state-change'
-                  }
+                  className={active ? 'filter-pill-active' : 'filter-pill'}
                 >
                   {tab.label}
                 </button>
@@ -81,11 +71,10 @@ export function GalleryPage() {
         </div>
       </section>
 
-      {/* Featured Submission (foto1.jpg) */}
+      {/* Featured Submission */}
       {showFeatured && (
-        <section className="max-w-7xl mx-auto px-5 lg:px-12 pb-gutter-lg lg:pb-gutter-xl">
+        <section className="container-wrap pb-gutter-lg lg:pb-gutter-xl">
           <article className="rounded bg-showcase text-on-showcase border border-light-outline-variant dark:border-zinc-800 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-            {/* Image Container */}
             <div
               className="lg:col-span-7 bg-light-on-background cursor-zoom-in relative group"
               onClick={() => setSelectedIndex(0)}
@@ -97,7 +86,6 @@ export function GalleryPage() {
               />
             </div>
 
-            {/* Metadata & Editorial Panel */}
             <div className="lg:col-span-5 p-5 sm:p-gutter-lg lg:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
               <div className="flex flex-col gap-gutter-md">
                 <div className="flex items-center justify-between gap-gutter-sm border-b border-light-outline pb-gutter-md">
@@ -150,13 +138,13 @@ export function GalleryPage() {
       )}
 
       {/* Gallery Grid */}
-      <section className="max-w-7xl mx-auto px-5 lg:px-12 pb-12 sm:pb-16 lg:pb-section">
+      <section className="container-wrap pb-12 sm:pb-16 lg:pb-section">
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-gutter-lg items-stretch">
           {visibleItems.map((item, idx) => (
             <article
               key={`${item.id}-${idx}`}
               onClick={() => setSelectedIndex((showFeatured ? 1 : 0) + idx)}
-              className="h-full rounded border border-light-outline-variant dark:border-zinc-800 bg-light-surface dark:bg-showcase p-3 sm:p-gutter-lg flex flex-col justify-between gap-2.5 sm:gap-gutter-md cursor-pointer transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-accent"
+              className="gallery-card"
             >
               <div className="flex flex-col gap-2.5 sm:gap-gutter-md">
                 {item.visualType === 'photo' && item.image && (

@@ -28,3 +28,115 @@
 .animate-surface-enter {
   animation: eltri-fade-up 250ms cubic-bezier(0.2, 0, 0, 1) both;
 }
+
+@layer components {
+  .app-shell {
+    @apply min-h-screen flex flex-col bg-light-surface dark:bg-light-on-background transition-colors duration-state-change ease-state-change;
+  }
+
+  /* Header & Navbar */
+  .site-header {
+    @apply sticky top-0 z-30 border-b border-light-outline-variant dark:border-zinc-800 bg-light-surface dark:bg-light-on-background transition-colors duration-state-change ease-state-change;
+  }
+  .site-header-inner {
+    @apply max-w-7xl mx-auto px-5 lg:px-12 h-16 sm:h-20 flex items-center justify-between gap-3 sm:gap-gutter-lg;
+  }
+  .brand-link {
+    @apply inline-flex items-center gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm;
+  }
+  .brand-text {
+    @apply font-display text-sm sm:text-title-md text-light-on-surface dark:text-on-showcase tracking-tight font-semibold;
+  }
+  .dot-primary {
+    @apply w-2 h-2 rounded-full bg-light-primary inline-block;
+  }
+  .dot-accent {
+    @apply w-2 h-2 rounded-full bg-accent inline-block;
+  }
+  .nav-group {
+    @apply flex items-center gap-3 sm:gap-gutter-lg lg:gap-gutter-xl;
+  }
+  .nav-links {
+    @apply flex items-center gap-4 sm:gap-gutter-lg lg:gap-gutter-xl;
+  }
+  .nav-link {
+    @apply font-label text-[10px] sm:text-label-md uppercase tracking-wider py-gutter-xs transition-colors duration-state-change ease-state-change text-light-on-surface-variant dark:text-showcase-muted hover:text-light-primary dark:hover:text-on-showcase;
+  }
+  .nav-link-active {
+    @apply font-label text-[10px] sm:text-label-md uppercase tracking-wider py-gutter-xs transition-colors duration-state-change ease-state-change text-light-on-surface dark:text-on-showcase border-b-2 border-light-primary;
+  }
+  .theme-btn {
+    @apply inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant dark:border-zinc-700 bg-light-surface-container-low dark:bg-showcase text-light-on-surface dark:text-on-showcase font-label text-[10px] sm:text-label-sm uppercase tracking-wider hover:border-light-primary dark:hover:border-accent transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary;
+  }
+
+  /* Footer */
+  .site-footer {
+    @apply relative overflow-hidden border-t border-light-outline-variant dark:border-zinc-800 bg-showcase;
+  }
+  .site-footer-inner {
+    @apply relative z-10 max-w-7xl mx-auto px-5 lg:px-12 py-8 sm:py-12 flex flex-col sm:flex-row items-center justify-between gap-gutter-md;
+  }
+  .footer-copy {
+    @apply font-label text-[10px] sm:text-label-sm text-white/90 uppercase drop-shadow-sm;
+  }
+  .footer-link {
+    @apply font-label text-[10px] sm:text-label-sm uppercase transition-colors duration-state-change ease-state-change drop-shadow-sm text-white/80 hover:text-white;
+  }
+  .footer-link-active {
+    @apply font-label text-[10px] sm:text-label-sm uppercase transition-colors duration-state-change ease-state-change drop-shadow-sm text-accent;
+  }
+
+  /* Shared Page Layout & Typography */
+  .page-section {
+    @apply max-w-7xl mx-auto px-5 lg:px-12 py-10 sm:py-14 lg:py-section;
+  }
+  .page-band {
+    @apply border-t border-light-outline-variant dark:border-zinc-800 bg-light-surface dark:bg-light-on-background py-10 sm:py-14 lg:py-section transition-colors duration-state-change ease-state-change;
+  }
+  .page-band-alt {
+    @apply border-t border-light-outline-variant dark:border-zinc-800 bg-light-surface-container-low dark:bg-zinc-950/60 py-10 sm:py-14 lg:py-section transition-colors duration-state-change ease-state-change;
+  }
+  .container-wrap {
+    @apply max-w-7xl mx-auto px-5 lg:px-12;
+  }
+  .status-pill {
+    @apply inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-zinc-700 bg-light-surface-container-low dark:bg-showcase;
+  }
+  .eyebrow {
+    @apply font-label text-[10px] sm:text-label-md text-light-primary dark:text-accent uppercase tracking-wider;
+  }
+  .hero-title {
+    @apply font-display text-2xl sm:text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-on-showcase text-balance;
+  }
+  .section-title {
+    @apply font-headline text-xl sm:text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance;
+  }
+  .body-copy {
+    @apply font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-2.5 sm:py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-[11px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary;
+  }
+  .btn-secondary {
+    @apply w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-2.5 sm:py-gutter-sm rounded border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface dark:text-on-showcase font-label text-[11px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary;
+  }
+
+  /* Cards */
+  .showcase-card {
+    @apply rounded bg-showcase text-on-showcase p-gutter-md sm:p-gutter-lg flex flex-col gap-gutter-md sm:gap-gutter-lg border border-light-outline-variant dark:border-zinc-800;
+  }
+  .profile-card {
+    @apply rounded border border-light-outline-variant dark:border-zinc-800 bg-light-surface-container-low dark:bg-showcase p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary;
+  }
+  .gallery-card {
+    @apply h-full rounded border border-light-outline-variant dark:border-zinc-800 bg-light-surface dark:bg-showcase p-3 sm:p-gutter-lg flex flex-col justify-between gap-2.5 sm:gap-gutter-md cursor-pointer transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-accent;
+  }
+  .filter-pill {
+    @apply px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface-variant dark:text-showcase-muted font-label text-[10px] sm:text-label-md uppercase tracking-wider hover:border-light-primary dark:hover:border-accent transition-colors duration-state-change ease-state-change;
+  }
+  .filter-pill-active {
+    @apply px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-[10px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change;
+  }
+}

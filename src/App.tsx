@@ -63,7 +63,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-light-surface dark:bg-light-on-background transition-colors duration-state-change ease-state-change">
+    <div className="app-shell">
       <Navbar
         activePage={activePage}
         onNavigate={handleNavigate}

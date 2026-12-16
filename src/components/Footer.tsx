@@ -7,7 +7,7 @@ interface FooterProps {
 
 export function Footer({ activePage, onNavigate }: FooterProps) {
   return (
-    <footer className="relative overflow-hidden border-t border-light-outline-variant dark:border-zinc-800 bg-showcase">
+    <footer className="site-footer">
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: "url('/images/footer-bg.jpg')" }}
@@ -17,10 +17,8 @@ export function Footer({ activePage, onNavigate }: FooterProps) {
         className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/60 to-black/45"
         aria-hidden="true"
       />
-      <div className="relative z-10 max-w-7xl mx-auto px-5 lg:px-12 py-8 sm:py-12 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
-        <span className="font-label text-[10px] sm:text-label-sm text-white/90 uppercase drop-shadow-sm">
-          WHO © 2026
-        </span>
+      <div className="site-footer-inner">
+        <span className="footer-copy">WHO © 2026</span>
         <div className="flex items-center gap-gutter-lg">
           <a
             href="#gallery"
@@ -28,11 +26,7 @@ export function Footer({ activePage, onNavigate }: FooterProps) {
               e.preventDefault();
               onNavigate('gallery');
             }}
-            className={`font-label text-[10px] sm:text-label-sm uppercase transition-colors duration-state-change ease-state-change drop-shadow-sm ${
-              activePage === 'gallery'
-                ? 'text-accent'
-                : 'text-white/80 hover:text-white'
-            }`}
+            className={activePage === 'gallery' ? 'footer-link-active' : 'footer-link'}
           >
             GALLERY
           </a>
@@ -42,11 +36,7 @@ export function Footer({ activePage, onNavigate }: FooterProps) {
               e.preventDefault();
               onNavigate('profile');
             }}
-            className={`font-label text-[10px] sm:text-label-sm uppercase transition-colors duration-state-change ease-state-change drop-shadow-sm ${
-              activePage === 'profile'
-                ? 'text-accent'
-                : 'text-white/80 hover:text-white'
-            }`}
+            className={activePage === 'profile' ? 'footer-link-active' : 'footer-link'}
           >
             PROFILE
           </a>
