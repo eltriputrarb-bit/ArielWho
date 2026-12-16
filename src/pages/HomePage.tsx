@@ -24,13 +24,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
             </div>
 
             <h1 className="font-display text-2xl sm:text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-on-showcase text-balance">
-              Curated Visuals. Living Profiles.
+              🥀
             </h1>
 
             <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
-              WHO brings high-contrast digital exhibitions, interactive spatial
-              studies, and verified creator portfolios together in a calm,
-              distraction-free workspace.
+              Who Pelajar yang sedang mendalami teknologi
             </p>
 
             <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-gutter-sm sm:gap-gutter-md pt-gutter-sm w-full sm:w-auto">
