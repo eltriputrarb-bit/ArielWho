@@ -62,7 +62,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     aria-hidden="true"
                   />
                   <span className="font-label text-[10px] sm:text-label-md text-on-showcase uppercase tracking-wider">
-                    ELTRI // EXHIBITION 04
+                    who // EXHIBITION 04
                   </span>
                 </div>
                 <span className="font-label text-[10px] sm:text-label-sm text-showcase-muted uppercase tabular-nums">
