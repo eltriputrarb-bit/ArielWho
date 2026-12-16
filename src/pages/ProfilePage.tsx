@@ -28,7 +28,7 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
 
             <div className="flex items-center gap-gutter-md sm:gap-gutter-lg">
               <img
-                src="/images/logo.jpg"
+                src="/images/029cdb5fe4e63.jpg"
                 alt="WHO logo"
                 className="w-12 h-12 sm:w-16 sm:h-16 rounded-full object-cover border border-light-outline-variant dark:border-zinc-700 shrink-0"
               />
@@ -135,40 +135,36 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
             {EDUCATION_HISTORY.map((edu) => (
               <article
                 key={edu.id}
-                className={`h-full rounded border bg-light-surface dark:bg-showcase p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change ${
-                  edu.isCurrent
+                className={`h-full rounded border bg-light-surface dark:bg-showcase p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change ${edu.isCurrent
                     ? 'border-light-primary'
                     : 'border-light-outline-variant dark:border-zinc-800'
-                }`}
+                  }`}
               >
                 <div className="flex flex-col gap-gutter-md">
                   <div className="flex items-center justify-between gap-gutter-sm">
                     <span
-                      className={`inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${
-                        edu.isCurrent
+                      className={`inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${edu.isCurrent
                           ? 'bg-light-primary-container dark:bg-light-primary/20 text-light-on-primary-container dark:text-accent'
                           : 'bg-light-surface-container dark:bg-zinc-800 text-light-on-surface-variant dark:text-showcase-muted'
-                      }`}
+                        }`}
                     >
                       {edu.period}
                     </span>
                     <span
-                      className={`material-symbols-outlined text-title-md ${
-                        edu.isCurrent
+                      className={`material-symbols-outlined text-title-md ${edu.isCurrent
                           ? 'text-light-primary dark:text-accent'
                           : 'text-light-outline dark:text-showcase-muted'
-                      }`}
+                        }`}
                     >
                       {edu.icon}
                     </span>
                   </div>
                   <header className="flex flex-col gap-gutter-xs">
                     <span
-                      className={`font-label text-[10px] sm:text-label-sm uppercase tracking-wider ${
-                        edu.isCurrent
+                      className={`font-label text-[10px] sm:text-label-sm uppercase tracking-wider ${edu.isCurrent
                           ? 'text-light-primary dark:text-accent'
                           : 'text-light-outline dark:text-showcase-muted'
-                      }`}
+                        }`}
                     >
                       {edu.level}
                     </span>
@@ -182,11 +178,10 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
                     {edu.statusLabel}
                   </span>
                   <span
-                    className={`font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${
-                      edu.isCurrent
+                    className={`font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${edu.isCurrent
                         ? 'text-light-primary dark:text-accent'
                         : 'text-light-on-surface-variant dark:text-showcase-muted'
-                    }`}
+                      }`}
                   >
                     {edu.statusValue}
                   </span>
