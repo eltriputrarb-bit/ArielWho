@@ -30,14 +30,14 @@ export function GalleryPage() {
                 className="w-2 h-2 rounded-full bg-accent inline-block"
                 aria-hidden="true"
               />
-              <span className="font-label text-label-md text-light-primary dark:text-accent uppercase tracking-wider">
+              <span className="font-label text-[10px] sm:text-label-md text-light-primary dark:text-accent uppercase tracking-wider">
                 GALLERY // ARCHIVE 2026
               </span>
             </div>
-            <h1 className="font-display text-display-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance">
+            <h1 className="font-display text-2xl sm:text-display-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance">
               Exhibitions &amp; Field Captures
             </h1>
-            <p className="font-body text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
+            <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
               Curated street photography and spatial studies indexed by medium
               and date.
             </p>
@@ -60,8 +60,8 @@ export function GalleryPage() {
                   onClick={() => setFilter(tab.id)}
                   className={
                     active
-                      ? 'px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change'
-                      : 'px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface-variant dark:text-showcase-muted font-label text-label-md uppercase tracking-wider hover:border-light-primary dark:hover:border-accent transition-colors duration-state-change ease-state-change'
+                      ? 'px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-[10px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change'
+                      : 'px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface-variant dark:text-showcase-muted font-label text-[10px] sm:text-label-md uppercase tracking-wider hover:border-light-primary dark:hover:border-accent transition-colors duration-state-change ease-state-change'
                   }
                 >
                   {tab.label}
@@ -89,35 +89,35 @@ export function GalleryPage() {
             <div className="lg:col-span-5 p-5 sm:p-gutter-lg lg:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
               <div className="flex flex-col gap-gutter-md">
                 <div className="flex items-center justify-between gap-gutter-sm border-b border-light-outline pb-gutter-md">
-                  <span className="font-label text-label-md text-accent uppercase tracking-wider">
+                  <span className="font-label text-[10px] sm:text-label-md text-accent uppercase tracking-wider">
                     {FEATURED_PHOTO.tag}
                   </span>
-                  <span className="font-label text-label-sm text-showcase-muted tabular-nums">
+                  <span className="font-label text-[10px] sm:text-label-sm text-showcase-muted tabular-nums">
                     {FEATURED_PHOTO.date}
                   </span>
                 </div>
 
-                <h2 className="font-headline text-headline-md text-on-showcase text-balance">
+                <h2 className="font-headline text-lg sm:text-headline-md text-on-showcase text-balance">
                   {FEATURED_PHOTO.title}
                 </h2>
 
-                <p className="font-body text-body-md text-showcase-muted text-pretty">
+                <p className="font-body text-xs sm:text-body-md text-showcase-muted text-pretty">
                   {FEATURED_PHOTO.description}
                 </p>
               </div>
 
               <div className="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline">
                 <div className="flex items-center justify-between">
-                  <span className="font-label text-label-sm text-showcase-muted uppercase">
+                  <span className="font-label text-[10px] sm:text-label-sm text-showcase-muted uppercase">
                     {FEATURED_PHOTO.source}
                   </span>
-                  <span className="font-label text-label-sm text-on-showcase uppercase tabular-nums">
+                  <span className="font-label text-[10px] sm:text-label-sm text-on-showcase uppercase tabular-nums">
                     {FEATURED_PHOTO.specs}
                   </span>
                 </div>
 
                 <div className="flex items-center justify-between gap-gutter-md">
-                  <span className="font-body text-body-sm text-showcase-muted">
+                  <span className="font-body text-xs sm:text-body-sm text-showcase-muted">
                     {FEATURED_PHOTO.author}
                   </span>
                   <button
@@ -168,24 +168,24 @@ export function GalleryPage() {
 
                 <header className="flex flex-col gap-1 sm:gap-gutter-xs">
                   <div className="flex items-center justify-between gap-1 sm:gap-gutter-sm">
-                    <span className="font-label text-[10px] sm:text-label-sm text-light-primary dark:text-accent uppercase">
+                    <span className="font-label text-[9px] sm:text-label-sm text-light-primary dark:text-accent uppercase">
                       {item.tag}
                     </span>
-                    <span className="font-label text-[10px] sm:text-label-sm text-light-outline dark:text-showcase-muted tabular-nums truncate">
+                    <span className="font-label text-[9px] sm:text-label-sm text-light-outline dark:text-showcase-muted tabular-nums truncate">
                       {item.date}
                     </span>
                   </div>
-                  <h3 className="font-title text-sm sm:text-title-md text-light-on-surface dark:text-on-showcase leading-snug">
+                  <h3 className="font-title text-[13px] sm:text-title-md text-light-on-surface dark:text-on-showcase leading-snug">
                     {item.title}
                   </h3>
-                  <p className="font-body text-xs sm:text-body-sm text-light-on-surface-variant dark:text-showcase-muted line-clamp-2 sm:line-clamp-none">
+                  <p className="font-body text-[11px] sm:text-body-sm text-light-on-surface-variant dark:text-showcase-muted line-clamp-2 sm:line-clamp-none">
                     {item.description}
                   </p>
                 </header>
               </div>
 
               <footer className="pt-2 sm:pt-gutter-sm border-t border-light-outline-variant dark:border-zinc-800 flex items-center justify-between">
-                <span className="font-label text-[10px] sm:text-label-sm text-light-outline dark:text-showcase-muted uppercase">
+                <span className="font-label text-[9px] sm:text-label-sm text-light-outline dark:text-showcase-muted uppercase">
                   {item.author}
                 </span>
                 <span className="material-symbols-outlined text-light-primary dark:text-accent text-base sm:text-title-md">

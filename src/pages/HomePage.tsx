@@ -18,16 +18,16 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 className="w-2 h-2 rounded-full bg-accent inline-block"
                 aria-hidden="true"
               />
-              <span className="font-label text-label-md text-light-on-surface-variant dark:text-showcase-muted uppercase tracking-wider">
+              <span className="font-label text-[10px] sm:text-label-md text-light-on-surface-variant dark:text-showcase-muted uppercase tracking-wider">
                 ARCHIVE &amp; STUDIO EDITION
               </span>
             </div>
 
-            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-on-showcase text-balance">
+            <h1 className="font-display text-2xl sm:text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-on-showcase text-balance">
               Curated Visuals. Living Profiles.
             </h1>
 
-            <p className="font-body text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
+            <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
               ELTRI brings high-contrast digital exhibitions, interactive spatial
               studies, and verified creator portfolios together in a calm,
               distraction-free workspace.
@@ -37,7 +37,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <button
                 type="button"
                 onClick={() => onNavigate('gallery')}
-                className="w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-3 sm:py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-2.5 sm:py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-[11px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
               >
                 Explore Gallery
               </button>
@@ -45,7 +45,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <button
                 type="button"
                 onClick={() => onNavigate('profile')}
-                className="w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-3 sm:py-gutter-sm rounded border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface dark:text-on-showcase font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-2.5 sm:py-gutter-sm rounded border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface dark:text-on-showcase font-label text-[11px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
               >
                 Open Profile
               </button>
@@ -61,11 +61,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     className="w-2 h-2 rounded-full bg-accent inline-block"
                     aria-hidden="true"
                   />
-                  <span className="font-label text-label-md text-on-showcase uppercase tracking-wider">
+                  <span className="font-label text-[10px] sm:text-label-md text-on-showcase uppercase tracking-wider">
                     ELTRI // EXHIBITION 04
                   </span>
                 </div>
-                <span className="font-label text-label-sm text-showcase-muted uppercase tabular-nums">
+                <span className="font-label text-[10px] sm:text-label-sm text-showcase-muted uppercase tabular-nums">
                   60 FPS · REALTIME
                 </span>
               </header>
@@ -74,10 +74,10 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <div className="relative rounded bg-light-on-background overflow-hidden border border-light-outline">
                 <HarmonicLatticeCanvas />
                 <div className="absolute bottom-gutter-md left-gutter-md right-gutter-md flex items-center justify-between pointer-events-none">
-                  <span className="font-label text-label-sm text-on-showcase uppercase">
+                  <span className="font-label text-[10px] sm:text-label-sm text-on-showcase uppercase">
                     RESONANCE STUDY · NO. 12
                   </span>
-                  <span className="font-label text-label-sm text-accent uppercase tabular-nums">
+                  <span className="font-label text-[10px] sm:text-label-sm text-accent uppercase tabular-nums">
                     ACTIVE
                   </span>
                 </div>
@@ -85,10 +85,10 @@ export function HomePage({ onNavigate }: HomePageProps) {
 
               <footer className="flex items-center justify-between gap-gutter-md">
                 <div>
-                  <h2 className="font-title text-title-md text-on-showcase">
+                  <h2 className="font-title text-sm sm:text-title-md text-on-showcase">
                     Harmonic Lattice
                   </h2>
-                  <p className="font-body text-body-sm text-showcase-muted">
+                  <p className="font-body text-xs sm:text-body-sm text-showcase-muted">
                     Featured in Gallery · Updated 2h ago
                   </p>
                 </div>
@@ -113,13 +113,13 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="max-w-7xl mx-auto px-5 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
             <div className="lg:col-span-7 flex flex-col gap-gutter-md">
-              <span className="font-label text-label-md text-light-primary dark:text-accent uppercase tracking-wider">
+              <span className="font-label text-[10px] sm:text-label-md text-light-primary dark:text-accent uppercase tracking-wider">
                 PROFILE
               </span>
-              <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance">
+              <h2 className="font-headline text-xl sm:text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance">
                 Your Creative Identity, Clearly Indexed.
               </h2>
-              <p className="font-body text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
+              <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
                 Organize published works, technical specifications, and
                 collaborator credits in one structured profile built for rapid
                 inspection.
@@ -142,10 +142,10 @@ export function HomePage({ onNavigate }: HomePageProps) {
                       className="w-12 h-12 rounded-full object-cover border border-light-outline-variant dark:border-zinc-700 shrink-0"
                     />
                     <div>
-                      <h3 className="font-title text-title-md text-light-on-surface dark:text-on-showcase">
+                      <h3 className="font-title text-sm sm:text-title-md text-light-on-surface dark:text-on-showcase">
                         ELTRI
                       </h3>
-                      <p className="font-label text-label-sm text-light-outline dark:text-showcase-muted uppercase">
+                      <p className="font-label text-[10px] sm:text-label-sm text-light-outline dark:text-showcase-muted uppercase">
                         @eltri · INDONESIA
                       </p>
                     </div>
@@ -154,7 +154,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     arrow_forward
                   </span>
                 </header>
-                <p className="font-body text-body-sm text-light-on-surface-variant dark:text-showcase-muted text-balance">
+                <p className="font-body text-xs sm:text-body-sm text-light-on-surface-variant dark:text-showcase-muted text-balance">
                   Pelajar SMK yang sedang mendalami teknologi, desain, dan
                   fotografi—mencatat proses belajar serta berbagai karya selama
                   masa sekolah

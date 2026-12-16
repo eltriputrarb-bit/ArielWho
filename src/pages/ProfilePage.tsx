@@ -25,28 +25,28 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
                 className="w-2 h-2 rounded-full bg-accent inline-block"
                 aria-hidden="true"
               />
-              <span className="font-label text-label-md text-light-on-surface-variant dark:text-showcase-muted uppercase tracking-wider">
+              <span className="font-label text-[10px] sm:text-label-md text-light-on-surface-variant dark:text-showcase-muted uppercase tracking-wider">
                 PROFILE // CREATOR ARCHIVE
               </span>
             </div>
 
-            <div className="flex items-center gap-gutter-lg">
+            <div className="flex items-center gap-gutter-md sm:gap-gutter-lg">
               <img
                 src="/images/logo.jpg"
                 alt="ELTRI logo"
-                className="w-16 h-16 rounded-full object-cover border border-light-outline-variant dark:border-zinc-700 shrink-0"
+                className="w-12 h-12 sm:w-16 sm:h-16 rounded-full object-cover border border-light-outline-variant dark:border-zinc-700 shrink-0"
               />
               <div className="flex flex-col gap-gutter-xs">
-                <h1 className="font-display text-display-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance">
+                <h1 className="font-display text-2xl sm:text-display-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance">
                   ELTRI
                 </h1>
-                <p className="font-label text-label-md text-light-outline dark:text-showcase-muted uppercase tracking-wider">
+                <p className="font-label text-[10px] sm:text-label-md text-light-outline dark:text-showcase-muted uppercase tracking-wider">
                   @ELTRI · INDONESIA
                 </p>
               </div>
             </div>
 
-            <p className="font-body text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
+            <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
               Pelajar SMK yang sedang mendalami teknologi, desain, dan
               fotografi—mencatat proses belajar serta berbagai karya selama masa
               sekolah.
@@ -56,14 +56,14 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
               <button
                 type="button"
                 onClick={scrollToEducation}
-                className="w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-3 sm:py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-2.5 sm:py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-[11px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
               >
                 Riwayat Pendidikan
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate('gallery')}
-                className="w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-3 sm:py-gutter-sm rounded border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface dark:text-on-showcase font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-gutter-lg py-2.5 sm:py-gutter-sm rounded border border-light-outline-variant dark:border-zinc-700 bg-light-surface dark:bg-showcase text-light-on-surface dark:text-on-showcase font-label text-[11px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
               >
                 Lihat Gallery
               </button>
@@ -79,29 +79,29 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
                     className="w-2 h-2 rounded-full bg-accent inline-block"
                     aria-hidden="true"
                   />
-                  <span className="font-label text-label-md text-on-showcase uppercase tracking-wider">
+                  <span className="font-label text-[10px] sm:text-label-md text-on-showcase uppercase tracking-wider">
                     RINGKASAN PROFIL
                   </span>
                 </div>
-                <span className="font-label text-label-sm text-accent uppercase tabular-nums">
+                <span className="font-label text-[10px] sm:text-label-sm text-accent uppercase tabular-nums">
                   AKTIF · 2026
                 </span>
               </header>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                 <div className="rounded border border-light-outline p-gutter-md flex flex-col gap-gutter-xs">
-                  <span className="font-label text-label-sm text-showcase-muted uppercase">
+                  <span className="font-label text-[10px] sm:text-label-sm text-showcase-muted uppercase">
                     PENDIDIKAN
                   </span>
-                  <span className="font-headline text-headline-md text-on-showcase tabular-nums">
+                  <span className="font-headline text-lg sm:text-headline-md text-on-showcase tabular-nums">
                     3 Jenjang
                   </span>
                 </div>
                 <div className="rounded border border-light-outline p-gutter-md flex flex-col gap-gutter-xs">
-                  <span className="font-label text-label-sm text-showcase-muted uppercase">
+                  <span className="font-label text-[10px] sm:text-label-sm text-showcase-muted uppercase">
                     RENTANG TAHUN
                   </span>
-                  <span className="font-headline text-headline-md text-on-showcase tabular-nums">
+                  <span className="font-headline text-lg sm:text-headline-md text-on-showcase tabular-nums">
                     2014–2026
                   </span>
                 </div>
@@ -109,10 +109,10 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
 
               <footer className="pt-gutter-md border-t border-light-outline flex items-center justify-between gap-gutter-md">
                 <div>
-                  <p className="font-title text-title-md text-on-showcase">
+                  <p className="font-title text-sm sm:text-title-md text-on-showcase">
                     SMK XXXXX XXX
                   </p>
-                  <p className="font-body text-body-sm text-showcase-muted">
+                  <p className="font-body text-xs sm:text-body-sm text-showcase-muted">
                     Pendidikan Terkini · 2023 - 2026
                   </p>
                 </div>
@@ -133,14 +133,14 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
         <div className="max-w-7xl mx-auto px-5 lg:px-12 flex flex-col gap-gutter-lg lg:gap-gutter-xl">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
             <div className="flex flex-col gap-gutter-xs">
-              <span className="font-label text-label-md text-light-primary dark:text-accent uppercase tracking-wider">
+              <span className="font-label text-[10px] sm:text-label-md text-light-primary dark:text-accent uppercase tracking-wider">
                 RIWAYAT PENDIDIKAN
               </span>
-              <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase">
+              <h2 className="font-headline text-xl sm:text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase">
                 Jejak Akademik
               </h2>
             </div>
-            <p className="font-body text-body-sm text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-balance">
+            <p className="font-body text-xs sm:text-body-sm text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-balance">
               Rekam jejak pendidikan formal dari tingkat dasar hingga menengah
               kejuruan.
             </p>
@@ -159,7 +159,7 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
                 <div className="flex flex-col gap-gutter-md">
                   <div className="flex items-center justify-between gap-gutter-sm">
                     <span
-                      className={`inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm uppercase tabular-nums ${
+                      className={`inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${
                         edu.isCurrent
                           ? 'bg-light-primary-container dark:bg-light-primary/20 text-light-on-primary-container dark:text-accent'
                           : 'bg-light-surface-container dark:bg-zinc-800 text-light-on-surface-variant dark:text-showcase-muted'
@@ -179,7 +179,7 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
                   </div>
                   <header className="flex flex-col gap-gutter-xs">
                     <span
-                      className={`font-label text-label-sm uppercase tracking-wider ${
+                      className={`font-label text-[10px] sm:text-label-sm uppercase tracking-wider ${
                         edu.isCurrent
                           ? 'text-light-primary dark:text-accent'
                           : 'text-light-outline dark:text-showcase-muted'
@@ -187,17 +187,17 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
                     >
                       {edu.level}
                     </span>
-                    <h3 className="font-title text-title-md text-light-on-surface dark:text-on-showcase">
+                    <h3 className="font-title text-sm sm:text-title-md text-light-on-surface dark:text-on-showcase">
                       {edu.school}
                     </h3>
                   </header>
                 </div>
                 <footer className="pt-gutter-sm border-t border-light-outline-variant dark:border-zinc-800 flex items-center justify-between">
-                  <span className="font-label text-label-sm text-light-outline dark:text-showcase-muted uppercase">
+                  <span className="font-label text-[10px] sm:text-label-sm text-light-outline dark:text-showcase-muted uppercase">
                     {edu.statusLabel}
                   </span>
                   <span
-                    className={`font-label text-label-sm uppercase tabular-nums ${
+                    className={`font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${
                       edu.isCurrent
                         ? 'text-light-primary dark:text-accent'
                         : 'text-light-on-surface-variant dark:text-showcase-muted'
