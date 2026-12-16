@@ -21,7 +21,7 @@ export function Footer({ activePage, onNavigate }: FooterProps) {
         <span className="footer-copy">WHO © 2026</span>
         <div className="flex items-center gap-gutter-lg">
           <a
-            href="#gallery"
+            href="/gallery"
             onClick={(e) => {
               e.preventDefault();
               onNavigate('gallery');
@@ -31,7 +31,7 @@ export function Footer({ activePage, onNavigate }: FooterProps) {
             GALLERY
           </a>
           <a
-            href="#profile"
+            href="/profile"
             onClick={(e) => {
               e.preventDefault();
               onNavigate('profile');

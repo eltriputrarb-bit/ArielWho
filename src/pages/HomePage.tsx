@@ -112,7 +112,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
             </div>
             <div className="lg:col-span-5">
               <a
-                href="#profile"
+                href="/profile"
                 onClick={(e) => {
                   e.preventDefault();
                   onNavigate('profile');

@@ -6,10 +6,15 @@ import { HomePage } from './pages/HomePage';
 import { ProfilePage } from './pages/ProfilePage';
 import type { PageId } from './types';
 
-function getPageFromHash(): PageId {
-  const hash = window.location.hash.replace('#', '');
+function getPageFromLocation(): PageId {
+  const path = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  if (path === 'gallery') return 'gallery';
+  if (path === 'profile') return 'profile';
+
+  const hash = window.location.hash.replace('#', '').toLowerCase();
   if (hash === 'gallery' || hash === 'gallery-top') return 'gallery';
   if (hash === 'profile' || hash === 'profile-top') return 'profile';
+
   return 'home';
 }
 
@@ -22,7 +27,9 @@ function getInitialTheme(): boolean {
 }
 
 export function App() {
-  const [activePage, setActivePage] = useState<PageId>(() => getPageFromHash());
+  const [activePage, setActivePage] = useState<PageId>(() =>
+    getPageFromLocation()
+  );
   const [isDark, setIsDark] = useState<boolean>(() => getInitialTheme());
 
   useEffect(() => {
@@ -40,11 +47,11 @@ export function App() {
   }, [isDark]);
 
   useEffect(() => {
-    const onHashChange = () => {
-      setActivePage(getPageFromHash());
+    const onPopState = () => {
+      setActivePage(getPageFromLocation());
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
   useEffect(() => {
@@ -81,7 +88,10 @@ export function App() {
 
   const handleNavigate = (page: PageId) => {
     setActivePage(page);
-    window.location.hash = page === 'home' ? '' : page;
+    const nextPath = page === 'home' ? '/' : `/${page}`;
+    if (window.location.pathname !== nextPath || window.location.hash) {
+      window.history.pushState({}, '', nextPath);
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 

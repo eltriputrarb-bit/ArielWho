@@ -17,7 +17,7 @@ export function Navbar({
     <header className="site-header">
       <div className="site-header-inner">
         <a
-          href="#home"
+          href="/"
           onClick={(e) => {
             e.preventDefault();
             onNavigate('home');
@@ -31,7 +31,7 @@ export function Navbar({
         <div className="nav-group">
           <nav aria-label="Primary" className="nav-links">
             <a
-              href="#gallery"
+              href="/gallery"
               aria-current={activePage === 'gallery' ? 'page' : undefined}
               onClick={(e) => {
                 e.preventDefault();
@@ -42,7 +42,7 @@ export function Navbar({
               GALLERY
             </a>
             <a
-              href="#profile"
+              href="/profile"
               aria-current={activePage === 'profile' ? 'page' : undefined}
               onClick={(e) => {
                 e.preventDefault();
