@@ -40,7 +40,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     date: '16/12 Desember 2026',
     title: 'Hutan',
     description: 'Dokumentasi visual terbaru — rekaman lapangan suasana hutan',
-    author: 'ELTRI',
+    author: '',
     source: 'SOURCE // HUTAN.MP4',
     specs: 'MP4 · 2026',
     video: '/videos/hutan.mp4',
