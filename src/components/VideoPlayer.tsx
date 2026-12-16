@@ -88,8 +88,9 @@ export function VideoPlayer({
   return (
     <div
       ref={containerRef}
-      className="relative group bg-black select-none overflow-hidden"
+      className="relative group bg-black select-none overflow-hidden media-protect"
       onClick={(e) => e.stopPropagation()}
+      onContextMenu={(e) => e.preventDefault()}
     >
       <video
         ref={videoRef}
@@ -97,6 +98,10 @@ export function VideoPlayer({
         autoPlay={autoPlay}
         playsInline
         preload="metadata"
+        controlsList="nodownload noplaybackrate"
+        disablePictureInPicture
+        onContextMenu={(e) => e.preventDefault()}
+        onDragStart={(e) => e.preventDefault()}
         onClick={togglePlay}
         onDoubleClick={toggleFullscreen}
         onPlay={() => setIsPlaying(true)}

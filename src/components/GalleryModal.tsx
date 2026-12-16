@@ -109,10 +109,14 @@ export function GalleryModal({
 
         <div className="overflow-y-auto flex-1">
           {item.image && (
-            <div className="bg-black border-b border-zinc-800 flex items-center justify-center">
+            <div
+              className="bg-black border-b border-zinc-800 flex items-center justify-center media-protect"
+              onContextMenu={(e) => e.preventDefault()}
+            >
               <img
                 src={item.image}
                 alt={item.imageAlt ?? item.title}
+                draggable={false}
                 className="w-full max-h-[55dvh] sm:max-h-[64vh] object-contain block mx-auto"
               />
             </div>

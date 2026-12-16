@@ -76,12 +76,14 @@ export function GalleryPage() {
         <section className="container-wrap pb-gutter-lg lg:pb-gutter-xl">
           <article className="rounded bg-showcase text-on-showcase border border-light-outline-variant dark:border-zinc-800 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
             <div
-              className="lg:col-span-7 bg-light-on-background cursor-zoom-in relative group"
+              className="lg:col-span-7 bg-light-on-background cursor-zoom-in relative group media-protect"
               onClick={() => setSelectedIndex(0)}
+              onContextMenu={(e) => e.preventDefault()}
             >
               <img
                 src={FEATURED_PHOTO.image}
                 alt={FEATURED_PHOTO.imageAlt}
+                draggable={false}
                 className="w-full h-56 sm:h-80 lg:h-[420px] object-cover block transition-opacity duration-state-change group-hover:opacity-95"
               />
             </div>
@@ -148,10 +150,14 @@ export function GalleryPage() {
             >
               <div className="flex flex-col gap-2.5 sm:gap-gutter-md">
                 {item.visualType === 'photo' && item.image && (
-                  <div className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 bg-light-surface-container dark:bg-light-on-background">
+                  <div
+                    className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 bg-light-surface-container dark:bg-light-on-background media-protect"
+                    onContextMenu={(e) => e.preventDefault()}
+                  >
                     <img
                       src={item.image}
                       alt={item.imageAlt}
+                      draggable={false}
                       className={`w-full h-28 sm:h-44 object-cover ${item.imagePosition ?? ''} block`}
                     />
                   </div>
