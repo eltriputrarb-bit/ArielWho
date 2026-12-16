@@ -38,16 +38,16 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
               />
               <div className="flex flex-col gap-gutter-xs">
                 <h1 className="font-display text-2xl sm:text-display-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-on-showcase text-balance">
-                  ELTRI
+                  WHO
                 </h1>
                 <p className="font-label text-[10px] sm:text-label-md text-light-outline dark:text-showcase-muted uppercase tracking-wider">
-                  @ELTRI · INDONESIA
+                  @WHO · INDONESIA
                 </p>
               </div>
             </div>
 
             <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
-              Pelajar SMK yang sedang mendalami teknologi, desain, dan
+              Pelajar yang sedang mendalami teknologi, desain, dan
               fotografi—mencatat proses belajar serta berbagai karya selama masa
               sekolah.
             </p>
@@ -110,7 +110,7 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
               <footer className="pt-gutter-md border-t border-light-outline flex items-center justify-between gap-gutter-md">
                 <div>
                   <p className="font-title text-sm sm:text-title-md text-on-showcase">
-                    SMK XXXXX XXX
+                    XXX XXXXX XXX
                   </p>
                   <p className="font-body text-xs sm:text-body-sm text-showcase-muted">
                     Pendidikan Terkini · 2023 - 2026
@@ -150,40 +150,36 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
             {EDUCATION_HISTORY.map((edu) => (
               <article
                 key={edu.id}
-                className={`h-full rounded border bg-light-surface dark:bg-showcase p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change ${
-                  edu.isCurrent
-                    ? 'border-light-primary'
-                    : 'border-light-outline-variant dark:border-zinc-800'
-                }`}
+                className={`h-full rounded border bg-light-surface dark:bg-showcase p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change ${edu.isCurrent
+                  ? 'border-light-primary'
+                  : 'border-light-outline-variant dark:border-zinc-800'
+                  }`}
               >
                 <div className="flex flex-col gap-gutter-md">
                   <div className="flex items-center justify-between gap-gutter-sm">
                     <span
-                      className={`inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${
-                        edu.isCurrent
-                          ? 'bg-light-primary-container dark:bg-light-primary/20 text-light-on-primary-container dark:text-accent'
-                          : 'bg-light-surface-container dark:bg-zinc-800 text-light-on-surface-variant dark:text-showcase-muted'
-                      }`}
+                      className={`inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${edu.isCurrent
+                        ? 'bg-light-primary-container dark:bg-light-primary/20 text-light-on-primary-container dark:text-accent'
+                        : 'bg-light-surface-container dark:bg-zinc-800 text-light-on-surface-variant dark:text-showcase-muted'
+                        }`}
                     >
                       {edu.period}
                     </span>
                     <span
-                      className={`material-symbols-outlined text-title-md ${
-                        edu.isCurrent
-                          ? 'text-light-primary dark:text-accent'
-                          : 'text-light-outline dark:text-showcase-muted'
-                      }`}
+                      className={`material-symbols-outlined text-title-md ${edu.isCurrent
+                        ? 'text-light-primary dark:text-accent'
+                        : 'text-light-outline dark:text-showcase-muted'
+                        }`}
                     >
                       {edu.icon}
                     </span>
                   </div>
                   <header className="flex flex-col gap-gutter-xs">
                     <span
-                      className={`font-label text-[10px] sm:text-label-sm uppercase tracking-wider ${
-                        edu.isCurrent
-                          ? 'text-light-primary dark:text-accent'
-                          : 'text-light-outline dark:text-showcase-muted'
-                      }`}
+                      className={`font-label text-[10px] sm:text-label-sm uppercase tracking-wider ${edu.isCurrent
+                        ? 'text-light-primary dark:text-accent'
+                        : 'text-light-outline dark:text-showcase-muted'
+                        }`}
                     >
                       {edu.level}
                     </span>
@@ -197,11 +193,10 @@ export function ProfilePage({ onNavigate }: ProfilePageProps) {
                     {edu.statusLabel}
                   </span>
                   <span
-                    className={`font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${
-                      edu.isCurrent
-                        ? 'text-light-primary dark:text-accent'
-                        : 'text-light-on-surface-variant dark:text-showcase-muted'
-                    }`}
+                    className={`font-label text-[10px] sm:text-label-sm uppercase tabular-nums ${edu.isCurrent
+                      ? 'text-light-primary dark:text-accent'
+                      : 'text-light-on-surface-variant dark:text-showcase-muted'
+                      }`}
                   >
                     {edu.statusValue}
                   </span>

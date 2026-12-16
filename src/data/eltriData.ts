@@ -8,8 +8,8 @@ export const FEATURED_PHOTO: GalleryItem = {
   title: 'Kota Makassar',
   description:
     'Dokumentasi jalan layang di Kota Makassar saat hujan melalui kaca depan kendaraan.',
-  author: 'By ELTRI',
-  source: 'SOURCE // FOTO1.JPG',
+  author: '',
+  source: 'SOURCE //',
   specs: '4:3 · RAW',
   image: '/images/foto1.jpg',
   imageAlt:
@@ -20,13 +20,13 @@ export const FEATURED_PHOTO: GalleryItem = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
-    id: 'overpass-elevation',
+    id: 'kota-makassar',
     category: 'photography',
     tag: 'PHOTO',
     date: '10/05 Mei 2026',
-    title: 'Overpass Elevation',
+    title: 'KOTA MAKASSAR',
     description: 'Detail crop · Concrete & overcast sky',
-    author: 'ELTRI',
+    author: '',
     image: '/images/foto1.jpg',
     imageAlt: 'Detail crop of rain droplets and highway overpass perspective',
     imagePosition: 'object-top',
@@ -34,12 +34,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     visualType: 'photo',
   },
   {
-    id: 'hutan',
+    id: 'hutan sendiri',
     category: 'video',
     tag: 'VIDEO',
     date: '16/12 Desember 2026',
     title: 'Hutan',
-    description: 'Dokumentasi visual terbaru — rekaman lapangan suasana hutan.',
+    description: 'Dokumentasi visual terbaru — rekaman lapangan suasana hutan',
     author: 'ELTRI',
     source: 'SOURCE // HUTAN.MP4',
     specs: 'MP4 · 2026',
@@ -51,10 +51,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 
 export const EDUCATION_HISTORY: EducationEntry[] = [
   {
-    id: 'smk',
+    id: 'XXX',
     period: '2023 - 2026',
-    level: 'SEKOLAH MENENGAH KEJURUAN',
-    school: 'SMK XXXXX XXX',
+    level: 'SEKOLAH',
+    school: 'XXX XXXXX XXX',
     statusLabel: 'STATUS',
     statusValue: '2023 - 2026',
     icon: 'school',

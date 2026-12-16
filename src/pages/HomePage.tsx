@@ -19,7 +19,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 aria-hidden="true"
               />
               <span className="font-label text-[10px] sm:text-label-md text-light-on-surface-variant dark:text-showcase-muted uppercase tracking-wider">
-                ARCHIVE &amp; STUDIO EDITION
+                ARCHIVE &amp; who
               </span>
             </div>
 
@@ -155,7 +155,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                   </span>
                 </header>
                 <p className="font-body text-xs sm:text-body-sm text-light-on-surface-variant dark:text-showcase-muted text-balance">
-                  Pelajar SMK yang sedang mendalami teknologi, desain, dan
+                  Pelajar yang sedang mendalami teknologi, desain, dan
                   fotografi—mencatat proses belajar serta berbagai karya selama
                   masa sekolah
                 </p>
