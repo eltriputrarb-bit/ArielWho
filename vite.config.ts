@@ -13,18 +13,21 @@ function jsObfuscatorPlugin(): Plugin {
           const result = JavaScriptObfuscator.obfuscate(file.code, {
             compact: true,
             controlFlowFlattening: true,
-            controlFlowFlatteningThreshold: 0.5,
+            controlFlowFlatteningThreshold: 0.6,
             deadCodeInjection: false,
+            disableConsoleOutput: true,
             identifierNamesGenerator: 'hexadecimal',
+            numbersToExpressions: true,
             renameGlobals: false,
-            selfDefending: false,
+            selfDefending: true,
+            simplify: true,
+            splitStrings: true,
+            splitStringsChunkLength: 10,
             stringArray: true,
             stringArrayEncoding: ['base64'],
             stringArrayRotate: true,
             stringArrayShuffle: true,
             stringArrayThreshold: 0.75,
-            splitStrings: true,
-            splitStringsChunkLength: 10,
             unicodeEscapeSequence: false,
           });
           file.code = result.getObfuscatedCode();
@@ -39,5 +42,14 @@ export default defineConfig({
   plugins: [react(), jsObfuscatorPlugin()],
   build: {
     sourcemap: false,
+    rolldownOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules')) {
+            return 'vendor';
+          }
+        },
+      },
+    },
   },
 });
