@@ -10,7 +10,7 @@ export function Footer({ activePage, onNavigate }: FooterProps) {
     <footer className="site-footer">
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url('/images/footer-bg.jpg')" }}
+        style={{ backgroundImage: "url('/images/AY6E961MYhSY4vAuuo.jpg')" }}
         aria-hidden="true"
       />
       <div
