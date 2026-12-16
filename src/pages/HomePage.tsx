@@ -122,7 +122,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <header className="flex items-center justify-between gap-gutter-md">
                   <div className="flex items-center gap-gutter-md">
                     <img
-                      src="/images/logo.jpg"
+                      src="/images/029cdb5fe4e63.jpg"
                       alt="WHO logo"
                       className="w-12 h-12 rounded-full object-cover border border-light-outline-variant dark:border-zinc-700 shrink-0"
                     />
