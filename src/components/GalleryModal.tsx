@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import type { GalleryItem } from '../types';
 import { VideoPlayer } from './VideoPlayer';
 
@@ -39,16 +40,16 @@ export function GalleryModal({
 
   if (!item) return null;
 
-  return (
+  return createPortal(
     <div
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-sm p-3 sm:p-gutter-lg animate-surface-enter"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 backdrop-blur-sm p-3 sm:p-gutter-lg"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-4xl max-h-[92dvh] flex flex-col rounded bg-showcase text-on-showcase border border-zinc-700 overflow-hidden"
+        className="w-full max-w-4xl max-h-[90dvh] flex flex-col rounded bg-showcase text-on-showcase border border-zinc-700 overflow-hidden shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <header className="flex items-center justify-between gap-2 px-4 sm:px-gutter-lg py-3 sm:py-gutter-md border-b border-zinc-800 shrink-0">
@@ -108,11 +109,11 @@ export function GalleryModal({
 
         <div className="overflow-y-auto flex-1">
           {item.image && (
-            <div className="bg-black border-b border-zinc-800">
+            <div className="bg-black border-b border-zinc-800 flex items-center justify-center">
               <img
                 src={item.image}
                 alt={item.imageAlt ?? item.title}
-                className="w-full max-h-[58dvh] sm:max-h-[68vh] object-contain block mx-auto"
+                className="w-full max-h-[55dvh] sm:max-h-[64vh] object-contain block mx-auto"
               />
             </div>
           )}
@@ -122,7 +123,7 @@ export function GalleryModal({
               <VideoPlayer
                 src={item.video}
                 autoPlay
-                className="w-full max-h-[58dvh] sm:max-h-[68vh] object-contain block mx-auto"
+                className="w-full max-h-[55dvh] sm:max-h-[64vh] object-contain block mx-auto"
               />
             </div>
           )}
@@ -148,6 +149,7 @@ export function GalleryModal({
           </div>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
