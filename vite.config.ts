@@ -10,26 +10,47 @@ function jsObfuscatorPlugin(): Plugin {
     generateBundle(_options, bundle) {
       for (const file of Object.values(bundle)) {
         if (file.type === 'chunk' && file.fileName.endsWith('.js')) {
-          const result = JavaScriptObfuscator.obfuscate(file.code, {
-            compact: true,
-            controlFlowFlattening: true,
-            controlFlowFlatteningThreshold: 0.6,
-            deadCodeInjection: false,
-            disableConsoleOutput: true,
-            identifierNamesGenerator: 'hexadecimal',
-            numbersToExpressions: true,
-            renameGlobals: false,
-            selfDefending: true,
-            simplify: true,
-            splitStrings: true,
-            splitStringsChunkLength: 10,
-            stringArray: true,
-            stringArrayEncoding: ['base64'],
-            stringArrayRotate: true,
-            stringArrayShuffle: true,
-            stringArrayThreshold: 0.75,
-            unicodeEscapeSequence: false,
-          });
+          const isVendor = file.fileName.includes('vendor');
+          const result = JavaScriptObfuscator.obfuscate(
+            file.code,
+            isVendor
+              ? {
+                  compact: true,
+                  identifierNamesGenerator: 'hexadecimal',
+                  renameGlobals: false,
+                  selfDefending: false,
+                  stringArray: true,
+                  stringArrayEncoding: ['base64'],
+                  stringArrayThreshold: 0.75,
+                }
+              : {
+                  compact: true,
+                  controlFlowFlattening: true,
+                  controlFlowFlatteningThreshold: 0.75,
+                  deadCodeInjection: false,
+                  disableConsoleOutput: true,
+                  identifierNamesGenerator: 'hexadecimal',
+                  numbersToExpressions: true,
+                  renameGlobals: false,
+                  selfDefending: true,
+                  simplify: true,
+                  splitStrings: true,
+                  splitStringsChunkLength: 5,
+                  stringArray: true,
+                  stringArrayCallsTransform: true,
+                  stringArrayCallsTransformThreshold: 1,
+                  stringArrayEncoding: ['rc4'],
+                  stringArrayIndexShift: true,
+                  stringArrayRotate: true,
+                  stringArrayShuffle: true,
+                  stringArrayWrappersCount: 2,
+                  stringArrayWrappersChainedCalls: true,
+                  stringArrayWrappersType: 'function',
+                  stringArrayThreshold: 1,
+                  transformObjectKeys: true,
+                  unicodeEscapeSequence: true,
+                }
+          );
           file.code = result.getObfuscatedCode();
         }
       }
