@@ -12,7 +12,7 @@ const FILTER_TABS: { id: GalleryCategory; label: string }[] = [
 
 export function GalleryPage() {
   const [filter, setFilter] = useState<GalleryCategory>('all');
-  const [selectedItem, setSelectedItem] = useState<GalleryItem | null>(null);
+  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
 
   const showFeatured = filter === 'all' || filter === FEATURED_PHOTO.category;
   const visibleItems = GALLERY_ITEMS.filter(
@@ -22,9 +22,8 @@ export function GalleryPage() {
     ...(showFeatured ? [FEATURED_PHOTO] : []),
     ...visibleItems,
   ];
-  const selectedIndex = selectedItem
-    ? lightboxList.findIndex((entry) => entry.id === selectedItem.id)
-    : -1;
+  const selectedItem =
+    selectedIndex !== null ? (lightboxList[selectedIndex] ?? null) : null;
 
   return (
     <main id="gallery-top" className="flex-1 animate-surface-enter">
@@ -64,7 +63,10 @@ export function GalleryPage() {
                   type="button"
                   role="tab"
                   aria-selected={active}
-                  onClick={() => setFilter(tab.id)}
+                  onClick={() => {
+                    setFilter(tab.id);
+                    setSelectedIndex(null);
+                  }}
                   className={
                     active
                       ? 'px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-[10px] sm:text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change'
@@ -86,7 +88,7 @@ export function GalleryPage() {
             {/* Image Container */}
             <div
               className="lg:col-span-7 bg-light-on-background cursor-zoom-in relative group"
-              onClick={() => setSelectedItem(FEATURED_PHOTO)}
+              onClick={() => setSelectedIndex(0)}
             >
               <img
                 src={FEATURED_PHOTO.image}
@@ -132,7 +134,7 @@ export function GalleryPage() {
                   </span>
                   <button
                     type="button"
-                    onClick={() => setSelectedItem(FEATURED_PHOTO)}
+                    onClick={() => setSelectedIndex(0)}
                     aria-label="Inspect Kota Makassar details"
                     className="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline bg-showcase text-on-showcase transition-colors duration-state-change ease-state-change hover:border-accent"
                   >
@@ -150,10 +152,10 @@ export function GalleryPage() {
       {/* Gallery Grid */}
       <section className="max-w-7xl mx-auto px-5 lg:px-12 pb-12 sm:pb-16 lg:pb-section">
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-gutter-lg items-stretch">
-          {visibleItems.map((item) => (
+          {visibleItems.map((item, idx) => (
             <article
-              key={item.id}
-              onClick={() => setSelectedItem(item)}
+              key={`${item.id}-${idx}`}
+              onClick={() => setSelectedIndex((showFeatured ? 1 : 0) + idx)}
               className="h-full rounded border border-light-outline-variant dark:border-zinc-800 bg-light-surface dark:bg-showcase p-3 sm:p-gutter-lg flex flex-col justify-between gap-2.5 sm:gap-gutter-md cursor-pointer transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-accent"
             >
               <div className="flex flex-col gap-2.5 sm:gap-gutter-md">
@@ -209,16 +211,20 @@ export function GalleryPage() {
 
       <GalleryModal
         item={selectedItem}
-        onClose={() => setSelectedItem(null)}
-        hasPrev={selectedIndex > 0}
-        hasNext={selectedIndex >= 0 && selectedIndex < lightboxList.length - 1}
+        onClose={() => setSelectedIndex(null)}
+        hasPrev={selectedIndex !== null && selectedIndex > 0}
+        hasNext={
+          selectedIndex !== null && selectedIndex < lightboxList.length - 1
+        }
         onPrev={() => {
-          if (selectedIndex > 0) setSelectedItem(lightboxList[selectedIndex - 1]);
+          setSelectedIndex((prev) =>
+            prev !== null && prev > 0 ? prev - 1 : prev
+          );
         }}
         onNext={() => {
-          if (selectedIndex >= 0 && selectedIndex < lightboxList.length - 1) {
-            setSelectedItem(lightboxList[selectedIndex + 1]);
-          }
+          setSelectedIndex((prev) =>
+            prev !== null && prev < lightboxList.length - 1 ? prev + 1 : prev
+          );
         }}
       />
     </main>
