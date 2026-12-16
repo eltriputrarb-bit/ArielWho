@@ -28,7 +28,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
             </h1>
 
             <p className="font-body text-xs sm:text-body-md text-light-on-surface-variant dark:text-showcase-muted max-w-prose text-pretty">
-              ELTRI brings high-contrast digital exhibitions, interactive spatial
+              WHO brings high-contrast digital exhibitions, interactive spatial
               studies, and verified creator portfolios together in a calm,
               distraction-free workspace.
             </p>
@@ -143,10 +143,10 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     />
                     <div>
                       <h3 className="font-title text-sm sm:text-title-md text-light-on-surface dark:text-on-showcase">
-                        ELTRI
+                        WHO
                       </h3>
                       <p className="font-label text-[10px] sm:text-label-sm text-light-outline dark:text-showcase-muted uppercase">
-                        @eltri · INDONESIA
+                        @WHO · INDONESIA
                       </p>
                     </div>
                   </div>
