@@ -11,7 +11,7 @@ export const FEATURED_PHOTO: GalleryItem = {
   author: '',
   source: 'SOURCE //',
   specs: '4:3 · RAW',
-  image: '/images/foto1.jpg',
+  image: '/gallery/foto1.jpg',
   imageAlt:
     'Raindrops on a windshield overlooking an urban overpass and highway in overcast weather',
   icon: 'arrow_outward',
@@ -27,7 +27,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'KOTA MAKASSAR',
     description: 'Detail crop · Concrete & overcast sky',
     author: '',
-    image: '/images/foto1.jpg',
+    image: '/gallery/foto1.jpg',
     imageAlt: 'Detail crop of rain droplets and highway overpass perspective',
     imagePosition: 'object-top',
     icon: 'photo_camera',
