@@ -88,7 +88,9 @@ export function VideoPlayer({
   return (
     <div
       ref={containerRef}
-      className="relative group bg-black select-none overflow-hidden media-protect"
+      className={`relative group select-none overflow-hidden media-protect ${
+        isFullscreen ? 'bg-black' : ''
+      }`}
       onClick={(e) => e.stopPropagation()}
       onContextMenu={(e) => e.preventDefault()}
     >

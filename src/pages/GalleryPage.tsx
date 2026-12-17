@@ -76,7 +76,7 @@ export function GalleryPage() {
         <section className="container-wrap pb-gutter-lg lg:pb-gutter-xl">
           <article className="rounded bg-showcase text-on-showcase border border-light-outline-variant dark:border-zinc-800 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
             <div
-              className="lg:col-span-7 bg-black flex items-center justify-center cursor-zoom-in relative group media-protect"
+              className="lg:col-span-7 cursor-zoom-in relative group media-protect"
               onClick={() => setSelectedIndex(0)}
               onContextMenu={(e) => e.preventDefault()}
             >
@@ -84,7 +84,7 @@ export function GalleryPage() {
                 src={FEATURED_PHOTO.image}
                 alt={FEATURED_PHOTO.imageAlt}
                 draggable={false}
-                className="w-full aspect-[4/3] object-contain block transition-opacity duration-state-change group-hover:opacity-95"
+                className="w-full h-auto block transition-opacity duration-state-change group-hover:opacity-95"
               />
             </div>
 
@@ -151,23 +151,23 @@ export function GalleryPage() {
               <div className="flex flex-col gap-2.5 sm:gap-gutter-md">
                 {item.visualType === 'photo' && item.image && (
                   <div
-                    className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 bg-black media-protect"
+                    className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 media-protect"
                     onContextMenu={(e) => e.preventDefault()}
                   >
                     <img
                       src={item.image}
                       alt={item.imageAlt}
                       draggable={false}
-                      className="w-full aspect-[4/3] object-contain block"
+                      className="w-full h-auto block"
                     />
                   </div>
                 )}
 
                 {item.visualType === 'video' && item.video && (
-                  <div className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 bg-black">
+                  <div className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700">
                     <VideoPlayer
                       src={item.video}
-                      className="w-full aspect-[4/3] object-contain block"
+                      className="w-full h-auto block"
                     />
                   </div>
                 )}
