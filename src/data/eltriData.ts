@@ -53,7 +53,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     tag: 'PHOTO',
     date: '17/12 Desember 2026',
     title: 'Good afternoon',
-    description: 'Detail crop · Concrete & overcast sky',
+    description: 'nangis melihat',
     author: '',
     image: '/gallery/f2ab13d9ae4cd85372.jpg',
     imageAlt: 'Detail crop of rain droplets and highway overpass perspective',
