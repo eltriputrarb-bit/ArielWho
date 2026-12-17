@@ -151,23 +151,23 @@ export function GalleryPage() {
               <div className="flex flex-col gap-2.5 sm:gap-gutter-md">
                 {item.visualType === 'photo' && item.image && (
                   <div
-                    className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 bg-light-surface-container dark:bg-light-on-background media-protect"
+                    className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 bg-black media-protect"
                     onContextMenu={(e) => e.preventDefault()}
                   >
                     <img
                       src={item.image}
                       alt={item.imageAlt}
                       draggable={false}
-                      className={`w-full h-28 sm:h-44 object-cover ${item.imagePosition ?? ''} block`}
+                      className="w-full aspect-[4/3] object-contain block"
                     />
                   </div>
                 )}
 
                 {item.visualType === 'video' && item.video && (
-                  <div className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 bg-light-on-background">
+                  <div className="rounded overflow-hidden border border-light-outline-variant dark:border-zinc-700 bg-black">
                     <VideoPlayer
                       src={item.video}
-                      className="w-full h-28 sm:h-44 object-cover block"
+                      className="w-full aspect-[4/3] object-contain block"
                     />
                   </div>
                 )}
