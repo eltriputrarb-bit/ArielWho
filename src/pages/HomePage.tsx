@@ -76,7 +76,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     Harmonic Lattice
                   </h2>
                   <p className="font-body text-xs sm:text-body-sm text-showcase-muted">
-                    Featured in Gallery · Updated 2h ago
+                    Featured in Gallery Update
                   </p>
                 </div>
                 <button
