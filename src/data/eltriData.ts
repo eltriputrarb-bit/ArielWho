@@ -37,7 +37,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'hutan sendiri',
     category: 'video',
     tag: 'VIDEO',
-    date: '16/12 Desember 2026',
+    date: '11/12 Desember 2026',
     title: 'Hutan',
     description: 'Dokumentasi visual terbaru — rekaman lapangan suasana hutan',
     author: '',
@@ -47,6 +47,20 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     icon: 'play_circle',
     visualType: 'video',
   },
+  {
+    id: 'Good afternoon',
+    category: 'photography',
+    tag: 'PHOTO',
+    date: '17/12 Desember 2026',
+    title: 'Good afternoon',
+    description: 'Detail crop · Concrete & overcast sky',
+    author: '',
+    image: '/gallery/f2ab13d9ae4cd85372.jpg',
+    imageAlt: 'Detail crop of rain droplets and highway overpass perspective',
+    imagePosition: 'object-top',
+    icon: 'photo_camera',
+    visualType: 'photo',
+  }
 ];
 
 export const EDUCATION_HISTORY: EducationEntry[] = [
