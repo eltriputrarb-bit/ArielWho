@@ -76,7 +76,7 @@ export function GalleryPage() {
         <section className="container-wrap pb-gutter-lg lg:pb-gutter-xl">
           <article className="rounded bg-showcase text-on-showcase border border-light-outline-variant dark:border-zinc-800 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
             <div
-              className="lg:col-span-7 bg-light-on-background cursor-zoom-in relative group media-protect"
+              className="lg:col-span-7 bg-black flex items-center justify-center cursor-zoom-in relative group media-protect"
               onClick={() => setSelectedIndex(0)}
               onContextMenu={(e) => e.preventDefault()}
             >
@@ -84,7 +84,7 @@ export function GalleryPage() {
                 src={FEATURED_PHOTO.image}
                 alt={FEATURED_PHOTO.imageAlt}
                 draggable={false}
-                className="w-full h-56 sm:h-80 lg:h-[420px] object-cover block transition-opacity duration-state-change group-hover:opacity-95"
+                className="w-full aspect-[4/3] object-contain block transition-opacity duration-state-change group-hover:opacity-95"
               />
             </div>
 
