@@ -88,7 +88,7 @@
     @apply relative overflow-hidden border-t border-light-outline-variant dark:border-zinc-800 bg-showcase;
   }
   .site-footer-inner {
-    @apply relative z-10 max-w-7xl mx-auto px-5 lg:px-12 py-8 sm:py-12 flex flex-col sm:flex-row items-center justify-between gap-gutter-md;
+    @apply relative z-10 max-w-7xl mx-auto px-5 lg:px-12 py-8 sm:py-12 flex flex-row items-center justify-between gap-3 sm:gap-gutter-md;
   }
   .footer-copy {
     @apply font-label text-[10px] sm:text-label-sm text-white/90 uppercase drop-shadow-sm;

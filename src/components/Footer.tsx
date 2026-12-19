@@ -36,7 +36,7 @@ export function Footer({ activePage, onNavigate }: FooterProps) {
           </span>
         </a>
 
-        <div className="flex items-center gap-gutter-lg">
+        <div className="flex items-center gap-3 sm:gap-gutter-lg shrink-0">
           <a
             href="/gallery"
             onClick={(e) => {
@@ -63,7 +63,7 @@ export function Footer({ activePage, onNavigate }: FooterProps) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram @eltriputra"
-            className="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 border border-white/20 text-white inline-flex items-center justify-center transition-colors duration-state-change ease-state-change shrink-0"
+            className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/15 hover:bg-white/25 border border-white/20 text-white inline-flex items-center justify-center transition-colors duration-state-change ease-state-change shrink-0"
           >
             <svg
               viewBox="0 0 24 24"
