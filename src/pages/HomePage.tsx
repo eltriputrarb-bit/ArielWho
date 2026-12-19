@@ -50,11 +50,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <div className="flex items-center gap-gutter-sm">
                   <span className="dot-accent" aria-hidden="true" />
                   <span className="font-label text-[10px] sm:text-label-md text-on-showcase uppercase tracking-wider">
-                    who // EXHIBITION 04
+                    who // 04
                   </span>
                 </div>
                 <span className="font-label text-[10px] sm:text-label-sm text-showcase-muted uppercase tabular-nums">
-                  60 FPS · REALTIME
+                  health dada
                 </span>
               </header>
 
@@ -62,7 +62,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <HarmonicLatticeCanvas />
                 <div className="absolute bottom-gutter-md left-gutter-md right-gutter-md flex items-center justify-between pointer-events-none">
                   <span className="font-label text-[10px] sm:text-label-sm text-on-showcase uppercase">
-                    RESONANCE STUDY · NO. 12
+                    NO. 30
                   </span>
                   <span className="font-label text-[10px] sm:text-label-sm text-accent uppercase tabular-nums">
                     ACTIVE
@@ -73,7 +73,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <footer className="flex items-center justify-between gap-gutter-md">
                 <div>
                   <h2 className="font-title text-sm sm:text-title-md text-on-showcase">
-                    Harmonic Lattice
+                    HEALTH
                   </h2>
                   <p className="font-body text-xs sm:text-body-sm text-showcase-muted">
                     Featured in Gallery Update
