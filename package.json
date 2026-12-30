@@ -1,0 +1,9 @@
+{
+  "name": "arielwho",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "mongodb": "^8.0.0"
+  }
+}
